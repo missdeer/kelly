@@ -63,4 +63,5 @@ Maintain by [missdeer](https://minidump.info/)
 
 ## License
 
-[Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html).
+Original changes use the [NO CLAUDE Reciprocal License 1.0](LICENSE).
+Upstream WeTalk code retains its [Apache 2.0 license](THIRD-PARTY-APACHE.txt).
